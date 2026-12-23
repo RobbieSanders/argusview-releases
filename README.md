@@ -1,72 +1,110 @@
 <div align="center">
 
-<img src="./assets/icon.png" alt="ArgusView" width="88" height="88" />
+<img src="./assets/icon.png" alt="ArgusView" width="84" height="84" />
 
-# ArgusView for Windows
+<h1>ArgusView for Windows</h1>
 
-### Every camera. One clear view.
-
-A modern, privacy-first multi-camera dashboard, offline Local AI detector, and instant-rewind DVR for Windows 10 & 11.
+<p><strong>Every camera. One clear view.</strong><br />
+Universal multi-camera dashboard, on-device Local AI detection, and instant-rewind DVR for Windows 10 &amp; 11.</p>
 
 <p>
-  <a href="https://github.com/RobbieSanders/argusview-releases/releases/latest"><img src="https://img.shields.io/github/v/release/RobbieSanders/argusview-releases?label=Latest%20Release&color=38bdf8&style=for-the-badge" alt="Latest Release" /></a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(x64)-1e293b?style=for-the-badge&logo=windows" alt="Windows 10/11 x64" />
-  <img src="https://img.shields.io/badge/Local%20AI-On--Device-22c55e?style=for-the-badge" alt="On-Device Local AI" />
-  <a href="https://robbiesanders.github.io/argusview-plugins"><img src="https://img.shields.io/badge/Plugins-Community%20Catalog-6366f1?style=for-the-badge" alt="Community Plugins" /></a>
+  <a href="https://github.com/RobbieSanders/argusview-releases/releases/latest"><img src="https://img.shields.io/github/v/release/RobbieSanders/argusview-releases?label=Release&color=38bdf8&style=for-the-badge" alt="Latest Release" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-1e293b?style=for-the-badge" alt="Windows 10 / 11 x64" />&nbsp;
+  <img src="https://img.shields.io/badge/Local%20AI-On--Device-22c55e?style=for-the-badge" alt="On-Device Local AI" />&nbsp;
+  <a href="https://robbiesanders.github.io/argusview-plugins"><img src="https://img.shields.io/badge/Plugins-Catalog-6366f1?style=for-the-badge" alt="Community Plugins" /></a>
 </p>
 
-<br />
-
-**[⬇️ Download Latest Windows Installer (`ArgusView-Setup.exe`)](https://github.com/RobbieSanders/argusview-releases/releases/latest)** &nbsp;&nbsp;•&nbsp;&nbsp; **[🧩 Browse Community Plugins](https://robbiesanders.github.io/argusview-plugins)**
+<p>
+  <a href="https://github.com/RobbieSanders/argusview-releases/releases/latest"><strong>⬇️ Download Windows Installer</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://robbiesanders.github.io/argusview-plugins"><strong>🧩 Community Plugin Directory</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/RobbieSanders/argusview-releases/issues"><strong>💬 Report an Issue</strong></a>
+</p>
 
 </div>
 
 ---
 
-## Why ArgusView?
+## Overview
 
-| Feature | What It Does |
+**ArgusView** brings all of your home or small-business cameras together into a single fast, native Windows desktop application — mixing local IP cameras, ONVIF devices, smart-home hubs, and community brand plugins side by side without paying for cloud AI subscriptions.
+
+### Key Features
+
+| Feature | Details |
 | :--- | :--- |
-| **🖥️ Unified Multi-Camera Dashboard** | Mix cameras from different brands and networks in one sleek dark-glass view. Supports **Spotlight**, **Auto**, **1 / 4 / 6 / 9** grids, drag-and-drop reordering, favorites, source filtering, Camera Patrol auto-cycling, digital zoom/pan, and always-on-top **pop-out windows**. |
-| **🧠 On-Device Local AI Detection** | Local **D-FINE-M** (high accuracy) & **YOLOX-s** (DirectML GPU accelerated) models detect **People, Vehicles, and Animals** across up to 6 cameras simultaneously right on your PC — with custom include/exclude detection zones, loitering alerts, static-object filtering, and **no video sent to any AI cloud**. |
-| **⏪ Instant Rewind (TimeShift DVR)** | Rolling local rewind buffer (5–60 minutes) on any continuous stream, timeline event markers, and 1-click **MP4 clip export** & PNG snapshots. |
-| **🔔 Always-On-Top Alert Popups** | Compact picture-in-picture alert popups over games, videos, or work with live video/clip preview, chime/spoken alerts, 1-click snooze, quiet hours, Do Not Disturb, and **Home Assistant / ntfy / Discord / JSON webhooks**. |
-| **🔒 Privacy-First Security** | Local 6-digit PIN lock with configurable timeout, Windows DPAPI credential encryption, screen-capture protection, and loopback auth relays so camera passwords never appear on process command lines. |
-| **🔌 Open Plugin Ecosystem** | Connect additional camera brands and smart-home security systems in one click from the built-in **Cloud & brand plugins** browser — each plugin runs in its own isolated process with SHA-256 verification. |
+| **🖥️ Unified Multi-Camera Grid** | View cameras from multiple brands and sites together in **Spotlight**, **Auto**, **1 / 4 / 6 / 9** layouts with drag-and-drop ordering, favorites, per-source filtering, **Camera Patrol** auto-cycling, smooth digital zoom & pan, and up to 4 always-on-top **pop-out camera windows**. |
+| **🧠 On-Device Local AI** | Runs **D-FINE-M** (high accuracy) and **YOLOX-s** (DirectML GPU accelerated) locally on your PC to detect **People, Vehicles, and Animals** across up to 6 cameras at once — complete with custom include/exclude detection zones, loitering alerts, and static-object filtering. No video is ever uploaded to any AI cloud. |
+| **⏪ Instant Rewind (TimeShift DVR)** | Local rolling rewind buffer (5–60 minutes) on continuous streams with clickable timeline event markers, instant playback controls, PNG snapshots, and 1-click **MP4 clip export**. |
+| **🔔 Smart Alert Popups & Webhooks** | Always-on-top picture-in-picture alert popups with live video, recorded clip, or snapshot previews, optional chimes & spoken alerts, per-camera snooze, quiet hours, Do Not Disturb, and **Home Assistant / ntfy / Discord / JSON webhooks**. |
+| **🔌 Open Plugin Ecosystem** | Install free community connector plugins in one click from **Add camera → Cloud & brand plugins** (SHA-256 verified, isolated per-plugin worker processes, zero raw secrets written to disk). |
+| **🔒 Privacy-First Design** | Local 6-digit PIN lock with configurable timeouts, Windows DPAPI encrypted credential vault, screen-capture/screen-share protection, and local loopback auth relays so camera passwords never appear on process command lines. |
 
 ---
 
 ## Supported Camera Sources
 
-| Source Type | Protocol / Method | Built-In? | Live + AI + DVR |
+| Source Type | Protocol / Integration | Built-In? | Live, AI & DVR |
 | :--- | :--- | :---: | :--- |
-| **IP Cameras (Reolink, Tapo, Amcrest, Hikvision, Dahua, Axis, etc.)** | ONVIF LAN Auto-Discovery (WS-Discovery + SOAP/Digest) | ✅ Built-in | Full support |
-| **Any RTSP / RTSPS / HLS / MJPEG / WebRTC Camera** | Direct stream URL with stream probe & HD/SD sub-streams | ✅ Built-in | Full support |
-| **Home Assistant / Frigate NVR / go2rtc** | Native 1-click bridge discovery & live sync | ✅ Built-in | Full support |
-| **Additional Brands & Security Systems** | Free community connector plugins (`*.avplugin`) | 🧩 1-click in-app | Per plugin |
+| **Local IP Cameras** *(Reolink, Tapo, Amcrest, Hikvision, Dahua, Axis, generic)* | ONVIF LAN Auto-Discovery (WS-Discovery, clock-skew sync, WS-Security & HTTP Digest) | ✅ Built-in | Full support |
+| **Direct Stream URLs** | `rtsp://`, `rtsps://`, `http(s)://` HLS & MJPEG, `webrtc://` (WHEP) with stream probing & HD/SD sub-streams | ✅ Built-in | Full support |
+| **Home Hubs & Stream Bridges** | Native 1-click discovery & in-place editing for **Home Assistant**, **Frigate NVR**, and **go2rtc** | ✅ Built-in | Full support |
+| **Cloud & Brand Ecosystems** | Isolated community connector plugins (`*.avplugin`) via the built-in plugin browser | 🧩 1-click in-app | Per plugin |
 
 ---
 
-## Quick Start (3 Steps)
+## Installation & Quick Start
 
-1. **Install:** Download and run **`ArgusView-Setup-*.exe`** from the **[Latest Release](https://github.com/RobbieSanders/argusview-releases/releases/latest)**.
-   > **Note on Windows SmartScreen:** While beta builds are unsigned, Windows Defender SmartScreen may show *"Windows protected your PC"*. Click **More info → Run anyway** to proceed.
-2. **Create Your Local PIN:** Choose a 6-digit PIN to protect camera access on your PC (stored encrypted locally via Windows DPAPI).
-3. **Add Your Cameras:** Click **Add your first camera** to browse 1-click **Cloud & brand plugins**, scan your LAN via **ONVIF**, connect a **Home Assistant / Frigate / go2rtc** hub, or paste any **RTSP / RTSPS** stream URL.
+1. **Download the installer:** Grab the latest `ArgusView-Setup-*.exe` from the **[Releases page](https://github.com/RobbieSanders/argusview-releases/releases/latest)**.
+   > **Windows SmartScreen Note:** Because beta installers are currently unsigned, Windows may display *"Windows protected your PC"*. Click **More info → Run anyway** to install.
+2. **Create your local PIN:** Choose a 6-digit PIN to protect camera access on your PC. Your PIN and camera credentials are encrypted locally using Windows DPAPI.
+3. **Add your cameras:** Click **Add your first camera** to:
+   - Browse **Cloud & brand plugins** for 1-click community brand connectors,
+   - Click **Scan my network** to auto-discover ONVIF cameras on your LAN,
+   - **Connect a home hub** (Home Assistant, Frigate, or go2rtc), or
+   - Paste any **RTSP / RTSPS / HLS / MJPEG / WebRTC** camera URL.
+
+---
+
+## Keyboard Shortcuts
+
+Press **`?`** on any unlocked screen inside ArgusView to view the interactive shortcuts sheet at any time.
+
+| Context | Shortcut | Action |
+| :--- | :--- | :--- |
+| **Live Camera View** | `F` or `F11` | Toggle full screen |
+| | `H` / `M` / `D` | Toggle HD/SD · Mute/Unmute · Toggle Instant Rewind (DVR) |
+| | `S` / `P` | Save PNG snapshot · Open always-on-top pop-out window |
+| | `←` / `→` | Previous / Next camera |
+| | `+` / `-` / `0` | Digital zoom in / out / reset |
+| **DVR & Recorded Clips** | `Space` or `K` | Play / Pause |
+| | `J` / `L` | Rewind 10s / Forward 10s |
+| | `[` / `]` | Newer / Older event clip |
+| **General** | `?` · `Esc` | Show keyboard shortcuts · Go back / exit full screen |
+
+---
+
+## Privacy, Security & Updates
+
+- **Encrypted local storage:** Camera credentials, hub tokens, and plugin session tokens are encrypted at rest via Windows DPAPI (`safeStorage`) and never sent to any ArgusView server.
+- **No command-line passwords:** Local RTSP and HTTP loopback relays inject credentials and Bearer tokens strictly in the main process.
+- **Isolated plugins:** Community plugins run in dedicated child processes with per-source secret isolation and SHA-256 verification before installation.
+- **Automatic updates:** ArgusView checks this repository for new releases automatically and notifies you when an update is ready — it never downloads or restarts without your click.
 
 ---
 
 ## System Requirements
 
-- **OS:** Windows 10 or Windows 11 (64-bit / x64)
-- **RAM:** 4 GB minimum (8 GB+ recommended for multi-camera D-FINE-M Local AI)
-- **GPU (Optional):** DirectX 12 / DirectML GPU for hardware-accelerated video decoding and ~5 ms YOLOX AI inference
-- **Updates:** Built-in automatic update notifications via GitHub Releases (never downloads or restarts without your confirmation)
+- **Operating System:** Windows 10 or Windows 11 (64-bit / x64)
+- **Memory:** 4 GB RAM minimum (8 GB+ recommended for multi-camera D-FINE-M Local AI)
+- **Graphics (Optional):** DirectX 12 / DirectML GPU for hardware-accelerated video decoding and ~5 ms YOLOX AI inference
+- **Network:** Local LAN access to your cameras, NVR, or home hub
 
 ---
 
 <div align="center">
 
-<sub>Built by <b>@1TickRob</b> · Releases &amp; auto-update feed for ArgusView Desktop · Need a brand connector? Visit the <a href="https://robbiesanders.github.io/argusview-plugins">Community Plugin Directory</a>.</sub>
+<sub>Created by <b>@1TickRob</b> · Looking for brand connectors? Visit the <a href="https://robbiesanders.github.io/argusview-plugins">Community Plugin Directory</a> · Found a bug? <a href="https://github.com/RobbieSanders/argusview-releases/issues">Open an issue</a>.</sub>
 
 </div>
