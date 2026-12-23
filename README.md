@@ -17,7 +17,7 @@ A modern, privacy-first multi-camera dashboard, offline Local AI detector, and i
 
 <br />
 
-**[⬇️ Download Latest Windows Installer (ArgusView-Setup.exe)](https://github.com/RobbieSanders/argusview-releases/releases/latest)** &nbsp;&nbsp;•&nbsp;&nbsp; **[🧩 Browse Community Plugins](https://robbiesanders.github.io/argusview-plugins)**
+**[⬇️ Download Latest Windows Installer (`ArgusView-Setup.exe`)](https://github.com/RobbieSanders/argusview-releases/releases/latest)** &nbsp;&nbsp;•&nbsp;&nbsp; **[🧩 Browse Community Plugins](https://robbiesanders.github.io/argusview-plugins)**
 
 </div>
 
@@ -39,20 +39,20 @@ A modern, privacy-first multi-camera dashboard, offline Local AI detector, and i
 ## Supported Camera Sources
 
 | Source Type | Protocol / Method | Built-In? | Live + AI + DVR |
-| :--- | :--- | :---: | :---: |
+| :--- | :--- | :---: | :--- |
 | **IP Cameras (Reolink, Tapo, Amcrest, Hikvision, Dahua, Axis, etc.)** | ONVIF LAN Auto-Discovery (WS-Discovery + SOAP/Digest) | ✅ Built-in | Full support |
 | **Any RTSP / RTSPS / HLS / MJPEG / WebRTC Camera** | Direct stream URL with stream probe & HD/SD sub-streams | ✅ Built-in | Full support |
 | **Home Assistant / Frigate NVR / go2rtc** | Native 1-click bridge discovery & live sync | ✅ Built-in | Full support |
-| **Additional Brands & Security Systems** | Free community connector plugins (*.avplugin) | 🧩 1-click in-app | Per plugin |
+| **Additional Brands & Security Systems** | Free community connector plugins (`*.avplugin`) | 🧩 1-click in-app | Per plugin |
 
 ---
 
 ## Quick Start (3 Steps)
 
-1. **Install:** Download and run **ArgusView-Setup-*.exe** from the **[Latest Release](https://github.com/RobbieSanders/argusview-releases/releases/latest)**.
+1. **Install:** Download and run **`ArgusView-Setup-*.exe`** from the **[Latest Release](https://github.com/RobbieSanders/argusview-releases/releases/latest)**.
    > **Note on Windows SmartScreen:** While beta builds are unsigned, Windows Defender SmartScreen may show *"Windows protected your PC"*. Click **More info → Run anyway** to proceed.
 2. **Create Your Local PIN:** Choose a 6-digit PIN to protect camera access on your PC (stored encrypted locally via Windows DPAPI).
-3. **Add Your Cameras:** Click **Add your first camera** to browse 1-click **Cloud & brand plugins**, scan your LAN via **ONVIF**, connect a **Home Assistant / Frigate / go2rtc** hub, or paste any **RTSP/RTSPS** stream URL.
+3. **Add Your Cameras:** Click **Add your first camera** to browse 1-click **Cloud & brand plugins**, scan your LAN via **ONVIF**, connect a **Home Assistant / Frigate / go2rtc** hub, or paste any **RTSP / RTSPS** stream URL.
 
 ---
 
